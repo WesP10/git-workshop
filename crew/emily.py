@@ -8,7 +8,7 @@ Only edit THIS file. Your teammates each have their own.
 NAME = "Emily Fu"
 SEAT = 2
 
-GITHUB = "TODO"      # your GitHub username, e.g. "octocat"
-SUBTEAM = "TODO"     # "ECC" or "Power"
-CALLSIGN = "TODO"    # pick a pilot callsign, e.g. "Maglev" (16 characters max)
-FUN_FACT = "TODO"    # one sentence about you
+GITHUB = "emilyfu"      # your GitHub username, e.g. "octocat"
+SUBTEAM = "ECC"     # "ECC" or "Power"
+CALLSIGN = "Flux"    # pick a pilot callsign, e.g. "Maglev" (16 characters max)
+FUN_FACT = "I can solder faster than I can type."    # one sentence about you
